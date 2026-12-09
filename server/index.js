@@ -54,6 +54,6 @@ app.use("/api/v1/admin", adminRoutes);
 // Server Configuration
 const PORT = process.env.PORT || 5000;
 
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
     console.log(`PulseWorks AI Server running on port ${PORT}`);
 });
